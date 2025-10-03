@@ -1,0 +1,9 @@
+cat > .nodemonignore << 'EOF'
+src/
+public/
+dist/
+node_modules/
+*.md
+*.json
+.git/
+EOF
